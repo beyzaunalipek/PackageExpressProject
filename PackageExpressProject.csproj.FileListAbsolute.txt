@@ -1,0 +1,7 @@
+C:\Users\vedat\Desktop\PackageExpressProject\bin\Debug\PackageExpressProject.exe.config
+C:\Users\vedat\Desktop\PackageExpressProject\bin\Debug\PackageExpressProject.exe
+C:\Users\vedat\Desktop\PackageExpressProject\bin\Debug\PackageExpressProject.pdb
+C:\Users\vedat\Desktop\PackageExpressProject\obj\Debug\PackageExpressProject.csproj.AssemblyReference.cache
+C:\Users\vedat\Desktop\PackageExpressProject\obj\Debug\PackageExpressProject.csproj.CoreCompileInputs.cache
+C:\Users\vedat\Desktop\PackageExpressProject\obj\Debug\PackageExpressProject.exe
+C:\Users\vedat\Desktop\PackageExpressProject\obj\Debug\PackageExpressProject.pdb
